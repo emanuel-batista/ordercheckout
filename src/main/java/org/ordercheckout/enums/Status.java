@@ -1,0 +1,16 @@
+package org.ordercheckout.enums;
+
+public enum Status {
+    ATIVO(1),
+    INATIVO(2);
+
+    private final int codigo;
+
+    Status(int codigo) {
+        this.codigo = codigo;
+    }
+
+    public int getCodigo() {
+        return this.codigo;
+    }
+}
